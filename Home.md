@@ -1,0 +1,1 @@
+Project Astrogeny aims to be a 'spreedsheet-simulator'-esque space exploration and simulation game. The design focuses on a clean, responsive, windowed interface design, high levels of simulation accuracy, and a fully fleshed-out scripting engine used to automate/macro tasks; providing challenges for someone of any programming ability.
